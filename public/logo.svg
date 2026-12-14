@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="UBConcept symbol">
+  <defs>
+    <clipPath id="icon-clip">
+      <rect x="28" y="28" width="200" height="200" rx="56" ry="56"/>
+    </clipPath>
+  </defs>
+  <rect x="28" y="28" width="200" height="200" rx="56" ry="56" fill="#C4FF61"/>
+  <g clip-path="url(#icon-clip)" fill="#10130F">
+    <!-- U mark -->
+    <path d="M66 66 L94 66 L94 146 Q94 164 112 164 L126 164 Q144 164 144 146 L144 110 L172 110 L172 150 Q172 192 130 192 L108 192 Q66 192 66 150 Z"/>
+    <!-- forward concept block -->
+    <rect x="148" y="66" width="44" height="44" rx="14"/>
+  </g>
+</svg>
