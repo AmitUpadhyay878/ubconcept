@@ -434,7 +434,7 @@ svg {
   position: absolute;
   right: var(--padding);
   bottom: 20px;
-  color: rgba(241, 240, 231, 0.4);
+  color: var(--green);
   font-family: var(--font-mono), monospace;
   font-size: 10px;
   letter-spacing: 0.1em;
