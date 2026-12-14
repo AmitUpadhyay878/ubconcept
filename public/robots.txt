@@ -1,0 +1,13 @@
+# UBConcept robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ubconcept.vercel.app/sitemap.xml
+
+# Disallow private/admin paths
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /*.json$
+Disallow: /*.xml$

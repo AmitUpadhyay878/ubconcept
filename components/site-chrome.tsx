@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { MenuToggle } from "./menu-toggle";
+import Link from "next/link";
 
 export function Logo({ href, children }: { href: string; children?: React.ReactNode }) {
   return (
@@ -72,6 +73,7 @@ export function SiteFooter() {
 
       <div className="container footer-meta">
         <span>© {year} UBConcept</span>
+        <span><Link href="/privacy-policy">Privacy</Link> | <Link href="/sitemap">Sitemap</Link> </span>
         <span>Independent software studio</span>
       </div>
     </footer>
