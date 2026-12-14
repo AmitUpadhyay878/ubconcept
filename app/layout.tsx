@@ -21,18 +21,20 @@ const dmMono = DM_Mono({
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://ubconcept.vercel.app/#organization",
   "name": "UBConcept",
+  "legalName": "UBConcept",
   "url": "https://ubconcept.vercel.app",
+  "logo": "https://ubconcept.vercel.app/logo.svg",
   "description": "UBConcept combines AI automation, modern data engineering, and custom software development to solve complex business challenges.",
-  "founder": [
-    {
-      "@type": "Person",
-      "name": "Amit Upadhyay"
-    }
-  ],
+  "foundingDate": "2023",
+  "founder": {
+    "@type": "Person",
+    "name": "Amit Upadhyay"
+  },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "UBConcept Office",
+    "streetAddress": "SG Highway",
     "addressLocality": "Ahmedabad",
     "addressRegion": "Gujarat",
     "postalCode": "380001",
@@ -48,7 +50,8 @@ const organizationSchema = {
     "telephone": "+91-8511546616",
     "contactType": "Customer Service",
     "email": "info.ubconcept@gmail.com",
-    "areaServed": ["IN", "US", "UK", "CA"]
+    "areaServed": ["IN", "US", "UK", "CA"],
+    "availableLanguage": ["English", "Hindi"]
   }
 };
 
@@ -58,15 +61,23 @@ const localBusinessSchema = {
   "@id": "https://ubconcept.vercel.app/#localbusiness",
   "name": "UBConcept",
   "url": "https://ubconcept.vercel.app",
+  "logo": "https://ubconcept.vercel.app/logo.svg",
   "telephone": "+91-8511546616",
-  "priceRange": "$",
+  "priceRange": "₹",
+  "currenciesAccepted": "INR",
+  "paymentAccepted": "Cash, Credit Card, UPI, Bank Transfer",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "UBConcept Office",
+    "streetAddress": "SG Highway",
     "addressLocality": "Ahmedabad",
     "addressRegion": "Gujarat",
     "postalCode": "380001",
     "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 23.0225,
+    "longitude": 72.5714
   },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
@@ -90,7 +101,8 @@ const localBusinessSchema = {
     "telephone": "+91-8511546616",
     "contactType": "Customer Service",
     "email": "info.ubconcept@gmail.com",
-    "areaServed": ["IN", "US", "UK", "CA", "DE", "FR"]
+    "areaServed": ["IN", "US", "UK", "CA", "DE", "FR"],
+    "availableLanguage": ["English", "Hindi"]
   }
 };
 
@@ -133,6 +145,9 @@ export const metadata: Metadata = {
     description: "UBConcept combines AI automation, modern data engineering, and custom software development to solve complex business challenges. Contact us to know more.",
     creator: "@ubconcept",
     images: ["https://ubconcept.vercel.app/og.png"],
+  },
+  verification: {
+    google: 'your-google-verification-code'
   },
   robots: {
     index: true,
