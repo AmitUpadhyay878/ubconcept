@@ -3,11 +3,11 @@ import { MetadataRoute } from "next";
 const BASE_URL = "https://ubconcept.vercel.app";
 
 const STATIC_PAGES = [
-  { path: "", priority: 1.0, changeFrequency: "weekly" },
-  { path: "work", priority: 0.8, changeFrequency: "weekly" },
-  { path: "services", priority: 0.8, changeFrequency: "monthly" },
-  { path: "privacy", priority: 0.3, changeFrequency: "yearly" },
-  { path: "terms", priority: 0.3, changeFrequency: "yearly" },
+  { path: "", priority: 1.0, changeFrequency: "weekly" as const },
+  { path: "work", priority: 0.8, changeFrequency: "weekly" as const },
+  { path: "services", priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "privacy", priority: 0.3, changeFrequency: "yearly" as const },
+  { path: "terms", priority: 0.3, changeFrequency: "yearly" as const },
 ];
 
 const SERVICE_SLUGS = [
