@@ -18,94 +18,6 @@ const dmMono = DM_Mono({
   display: "swap",
 });
 
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://ubconcept.vercel.app/#organization",
-  "name": "UBConcept",
-  "legalName": "UBConcept",
-  "url": "https://ubconcept.vercel.app",
-  "logo": "https://ubconcept.vercel.app/logo.svg",
-  "description": "UBConcept combines AI automation, modern data engineering, and custom software development to solve complex business challenges.",
-  "foundingDate": "2023",
-  "founder": {
-    "@type": "Person",
-    "name": "Amit Upadhyay"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "SG Highway",
-    "addressLocality": "Ahmedabad",
-    "addressRegion": "Gujarat",
-    "postalCode": "380001",
-    "addressCountry": "IN"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/ubconcept/",
-    "https://github.com/ubconcept",
-    "https://twitter.com/ubconcept"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+91-8511546616",
-    "contactType": "Customer Service",
-    "email": "info.ubconcept@gmail.com",
-    "areaServed": ["IN", "US", "UK", "CA"],
-    "availableLanguage": ["English", "Hindi"]
-  }
-};
-
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://ubconcept.vercel.app/#localbusiness",
-  "name": "UBConcept",
-  "url": "https://ubconcept.vercel.app",
-  "logo": "https://ubconcept.vercel.app/logo.svg",
-  "telephone": "+91-8511546616",
-  "priceRange": "₹",
-  "currenciesAccepted": "INR",
-  "paymentAccepted": "Cash, Credit Card, UPI, Bank Transfer",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "SG Highway",
-    "addressLocality": "Ahmedabad",
-    "addressRegion": "Gujarat",
-    "postalCode": "380001",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 23.0225,
-    "longitude": 72.5714
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "10:00",
-    "closes": "19:00"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/ubconcept/",
-    "https://github.com/ubconcept",
-    "https://twitter.com/ubconcept"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+91-8511546616",
-    "contactType": "Customer Service",
-    "email": "info.ubconcept@gmail.com",
-    "areaServed": ["IN", "US", "UK", "CA", "DE", "FR"],
-    "availableLanguage": ["English", "Hindi"]
-  }
-};
-
 export const metadata: Metadata = {
   title: "UBConcept | AI Powered Web and Mobile App Development Agency",
   description:
@@ -162,12 +74,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  other: {
-    "script:ld+json": [
-      JSON.stringify(organizationSchema),
-      JSON.stringify(localBusinessSchema)
-    ]
-  }
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -176,6 +82,104 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${spaceGrotesk.variable} ${dmMono.variable}`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "@id": "https://ubconcept.vercel.app/#organization",
+              "name": "UBConcept",
+              "legalName": "UBConcept",
+              "url": "https://ubconcept.vercel.app",
+              "logo": "https://ubconcept.vercel.app/logo.svg",
+              "description": "UBConcept combines AI automation, modern data engineering, and custom software development to solve complex business challenges.",
+              "foundingDate": "2023",
+              "founder": {
+                "@type": "Person",
+                "name": "Amit Upadhyay"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "SG Highway",
+                "addressLocality": "Ahmedabad",
+                "addressRegion": "Gujarat",
+                "postalCode": "380001",
+                "addressCountry": "IN"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/company/ubconcept/",
+                "https://github.com/ubconcept",
+                "https://twitter.com/ubconcept"
+              ],
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91-8511546616",
+                "contactType": "Customer Service",
+                "email": "info.ubconcept@gmail.com",
+                "areaServed": ["IN", "US", "UK", "CA"],
+                "availableLanguage": ["English", "Hindi"]
+              }
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "@id": "https://ubconcept.vercel.app/#localbusiness",
+              "name": "UBConcept",
+              "url": "https://ubconcept.vercel.app",
+              "logo": "https://ubconcept.vercel.app/logo.svg",
+              "telephone": "+91-8511546616",
+              "priceRange": "₹",
+              "currenciesAccepted": "INR",
+              "paymentAccepted": "Cash, Credit Card, UPI, Bank Transfer",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "SG Highway",
+                "addressLocality": "Ahmedabad",
+                "addressRegion": "Gujarat",
+                "postalCode": "380001",
+                "addressCountry": "IN"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.0225,
+                "longitude": 72.5714
+              },
+              "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "10:00",
+                "closes": "19:00"
+              },
+              "sameAs": [
+                "https://www.linkedin.com/company/ubconcept/",
+                "https://github.com/ubconcept",
+                "https://twitter.com/ubconcept"
+              ],
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91-8511546616",
+                "contactType": "Customer Service",
+                "email": "info.ubconcept@gmail.com",
+                "areaServed": ["IN", "US", "UK", "CA", "DE", "FR"],
+                "availableLanguage": ["English", "Hindi"]
+              }
+            })
+          }}
+        />
+      </head>
       <body>
       
           <SiteMotion>
